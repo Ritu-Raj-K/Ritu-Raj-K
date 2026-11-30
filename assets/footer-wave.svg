@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 130" width="100%" height="100%" fill="none">
+  <defs>
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00d4ff" stop-opacity="0.22" />
+      <stop offset="50%" stop-color="#7c3aed" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#ec4899" stop-opacity="0.22" />
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.42" />
+      <stop offset="50%" stop-color="#00d4ff" stop-opacity="0.42" />
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0.42" />
+    </linearGradient>
+    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00d4ff" />
+      <stop offset="50%" stop-color="#a855f7" />
+      <stop offset="100%" stop-color="#ec4899" />
+    </linearGradient>
+    <clipPath id="footerClip">
+      <rect x="0" y="0" width="1200" height="130" rx="16" ry="16" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#footerClip)">
+    <rect x="0" y="0" width="1200" height="130" rx="16" fill="#0b0e18" />
+
+    <!-- Animated Wave Layer 1 -->
+    <path fill="url(#waveGrad1)">
+      <animate
+        attributeName="d"
+        dur="9s"
+        repeatCount="indefinite"
+        values="
+          M0,70 C240,25 480,105 720,65 C960,25 1080,85 1200,60 L1200,130 L0,130 Z;
+          M0,55 C260,100 500,25 760,75 C980,105 1100,35 1200,70 L1200,130 L0,130 Z;
+          M0,70 C240,25 480,105 720,65 C960,25 1080,85 1200,60 L1200,130 L0,130 Z
+        "
+      />
+    </path>
+
+    <!-- Animated Wave Layer 2 -->
+    <path fill="url(#waveGrad2)">
+      <animate
+        attributeName="d"
+        dur="6.5s"
+        repeatCount="indefinite"
+        values="
+          M0,88 C300,118 550,55 860,92 C1020,110 1120,70 1200,88 L1200,130 L0,130 Z;
+          M0,96 C280,52 580,118 880,78 C1040,56 1130,108 1200,90 L1200,130 L0,130 Z;
+          M0,88 C300,118 550,55 860,92 C1020,110 1120,70 1200,88 L1200,130 L0,130 Z
+        "
+      />
+    </path>
+
+    <!-- Centered Footer Copy -->
+    <text x="600" y="48" text-anchor="middle" fill="url(#textGrad)" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="19" font-weight="700" letter-spacing="0.3">
+      Let's build something impactful together
+    </text>
+    <text x="600" y="74" text-anchor="middle" fill="#cbd5e1" font-family="'Cascadia Code', Consolas, monospace" font-size="12.5" opacity="0.9">
+      Open to Full Stack, AI/ML &amp; Software Engineering Opportunities  •  riturajkumar.dev@gmail.com
+    </text>
+  </g>
+</svg>
