@@ -29,7 +29,7 @@
   <a href="https://x.com/Raj_Ritu_Kumar">
     <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
   </a>
-  <a href="mailto:riturajkumar.dev@gmail.com">
+  <a href="mailto:riturajkumar1105@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=Ritu-Raj-K&label=VIEWS&color=7C3AED&style=for-the-badge" alt="Profile Views" />
@@ -231,6 +231,16 @@ I am a **Full Stack Developer**, **AI/ML Engineer**, and **Android App Developer
 
 <p align="center">
   <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Ritu-Raj-K&theme=tokyo-night&bg_color=0B0E18&color=00D4FF&line=7C3AED&point=EC4899&area=true&hide_border=true" width="95%" alt="Contribution Activity Graph" />
+</p>
+
+<img src="./assets/section-divider.svg" width="100%" alt="" />
+
+<h2><img src="./assets/icons/leetcode.svg" width="26" height="26" align="absmiddle" />&nbsp; LeetCode Analytics</h2>
+
+<p align="center">
+  <a href="https://leetcode.com/u/Ritu-Raj-K/">
+    <img src="https://leetcard.jacoblin.cool/Ritu-Raj-K?theme=dark&ext=heatmap&border=0&radius=8&colors=0B0E18,161B2E,F8FAFC,94A3B8,00D4FF,10B981,FFA116,EC4899" alt="Rituraj's LeetCode Stats &amp; Heatmap" />
+  </a>
 </p>
 
 <br />
