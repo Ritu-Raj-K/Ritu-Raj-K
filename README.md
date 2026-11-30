@@ -247,5 +247,5 @@ I am a **Full Stack Developer**, **AI/ML Engineer**, and **Android App Developer
 
 <!-- Animated Wave Footer -->
 <a href="https://riturajk-portfolio.vercel.app">
-  <img src="./assets/footer-wave.svg" width="100%" alt="Let's build something impactful together" />
+  <img src="https://raw.githubusercontent.com/Ritu-Raj-K/Ritu-Raj-K/main/assets/footer-wave.svg?v=2" width="100%" alt="Let's build something impactful together" />
 </a>
