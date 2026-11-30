@@ -230,7 +230,7 @@ I am a **Full Stack Developer**, **AI/ML Engineer**, and **Android App Developer
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ritu-Raj-K&theme=tokyo-night&bg_color=0B0E18&color=00D4FF&line=7C3AED&point=EC4899&area=true&hide_border=true" width="95%" alt="Contribution Activity Graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Ritu-Raj-K&theme=tokyo-night&bg_color=0B0E18&color=00D4FF&line=7C3AED&point=EC4899&area=true&hide_border=true" width="95%" alt="Contribution Activity Graph" />
 </p>
 
 <br />
